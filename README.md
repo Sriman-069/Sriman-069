@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./profile-design.png" width="100%" alt="Sriman D - Developer Portfolio"/>
+</p>
+
 # 👋 Hey, I'm Sriman D
 
 <h3 align="center">
@@ -142,7 +147,6 @@ Exploring connected-device dashboards, real-time sensor monitoring and web-based
 ---
 
 ## 🤝 LET'S CONNECT
-
 
 <p align="center">
   <a href="https://github.com/Sriman-069">
